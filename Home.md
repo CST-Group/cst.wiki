@@ -1,1 +1,1 @@
-Go to the [CST Home Page](http://rgudwin.github.io/cst).
+Go to the [CST Home Page](http://cst.fee.unicamp.br).
